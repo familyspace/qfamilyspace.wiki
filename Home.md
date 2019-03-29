@@ -18,5 +18,4 @@ pip install -r requirements.txt
 
 ## Run it !
 If you have cloned or downloaded the familyspace-pyqt source, the easiest way to run familyspace-pyqt is:
-* On Linux and mac: execute `bin/familyspace-pyqt`
-* On Windows: execute `python bin\familyspace-pyqt.pyw`
+* execute `python familyspace-pyqt.py`
