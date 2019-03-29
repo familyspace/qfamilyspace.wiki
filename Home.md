@@ -1,7 +1,7 @@
 # User Documentation
 ## Prerequisites
 
-If you don't use the package for your distribution, you can still run familyspace-pyqt without installation but you will need to install manually two things: python and pyqt.
+If you don't use the package for your distribution, you can still run QFamilySpace without installation but you will need to install manually two things: Python and PyQt5.
 
 ### To install on Linux:
 - Install Python packages
