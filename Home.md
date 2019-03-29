@@ -17,5 +17,5 @@ pip install -r requirements.txt
 ```
 
 ## Run it !
-If you have cloned or downloaded the familyspace-pyqt source, the easiest way to run familyspace-pyqt is:
+If you have cloned or downloaded the QFamilySpace source, the easiest way to run QFamilySpace is:
 * execute `python qfamilyspace.py`
