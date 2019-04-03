@@ -9,6 +9,7 @@ If you don't use the package for your distribution, you can still run QFamilySpa
 ### To install on Windows:
 - Install [Python 3.6](http://www.python.org/download/)
 - Install Python packages
+
 It is also possible to use winpython on windows which come with python and PyQt5 https://winpython.github.io/
 
 ### Install Python packages
