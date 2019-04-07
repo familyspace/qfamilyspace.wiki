@@ -19,4 +19,4 @@ pip install -r requirements.txt
 
 ## Run it !
 If you have cloned or downloaded the QFamilySpace source, the easiest way to run QFamilySpace is:
-* execute `python qfamilyspace/qfamilyspace.py`
+* execute `cd qfamilyspace && python qfamilyspace.py`
